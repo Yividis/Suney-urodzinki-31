@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Gift for Suny</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #08060d;
+            color: white;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            background: #7925c8;
+            filter: blur(180px);
+            opacity: 0.18;
+            top: 10%;
+            left: 30%;
+            z-index: -1;
+        }
+
+        header {
+            padding: 28px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ffffff12;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: #bd8aff;
+        }
+
+        .tag {
+            color: #aaa;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        main {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .label {
+            color: #bd8aff;
+            letter-spacing: 5px;
+            font-size: 12px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(48px, 10vw, 105px);
+            letter-spacing: 5px;
+            text-shadow: 0 0 35px #8c35e888;
+        }
+
+        .subtitle {
+            color: #c5b9d1;
+            font-size: 18px;
+            margin-top: 20px;
+            line-height: 1.7;
+        }
+
+        .gift-button {
+            margin-top: 40px;
+            padding: 18px 35px;
+            border: 1px solid #a65cff;
+            background: linear-gradient(135deg, #772ac1, #35105d);
+            color: white;
+            text-decoration: none;
+            letter-spacing: 2px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .gift-button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 30px #9b42ee77;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #777;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SUNEYTV</div>
+        <div class="tag">COMMUNITY PROJECT</div>
+    </header>
+
+    <main>
+        <div class="label">A SPECIAL SURPRISE</div>
+
+        <h1>FOR SUNEYTV</h1>
+
+        <p class="subtitle">
+            This is not just a website.<br>
+            This is a gift made with love by your community.
+        </p>
+
+        <a href="dashboard.html" class="gift-button">
+            OPEN YOUR GIFT ✦
+        </a>
+    </main>
+
+    <footer>
+        MADE WITH LOVE BY YOUR COMMUNITY · 2027
+    </footer>
+
+</body>
+</html>
+

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suny | Birthday Community</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #08060d;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: #7925c8;
+    filter: blur(190px);
+    opacity: .16;
+    top: 10%;
+    left: 30%;
+    z-index: -1;
+}
+
+header {
+    padding: 24px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ffffff18;
+}
+
+.logo {
+    color: #bd8aff;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.home {
+    color: #c9a5ff;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 85px 25px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.label {
+    color: #b77aff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    margin-bottom: 18px;
+}
+
+.description {
+    color: #aaa0b9;
+    line-height: 1.8;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    display: block;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(145deg, #191323, #0d0a13);
+    border: 1px solid #ffffff18;
+    border-radius: 15px;
+    padding: 35px 25px;
+    min-height: 205px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #a45bff;
+    box-shadow: 0 10px 35px #852de533;
+}
+
+.icon {
+    font-size: 35px;
+    margin-bottom: 22px;
+}
+
+.card h2 {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #a69bad;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #756b80;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+@media(max-width: 750px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 480px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding-top: 55px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SUNEYTV</div>
+    <a class="home" href="index.html">← HOME</a>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <div class="label">Od ludzików z czatu</div>
+
+        <h1>PREZENT DLA SUNYEGO</h1>
+
+        <p class="description">
+            Coś wyjątkowego od "kochanych" widzów XDDDD<br>
+            Wszystko zrobione przez najwspanialszy czat. pzdr
+        </p>
+    </section>
+
+    <section class="grid">
+
+        <a href="wishes.html" class="card">
+            <div class="icon">💌</div>
+            <h2>ŻYCZENIA</h2>
+            <p>tutaj sie napisze ze to są slowka i zyczenia od nas itp</p>
+        </a>
+
+        <a href="fanarts.html" class="card">
+            <div class="icon">🎨</div>
+            <h2>GALERIA FANARTÓW</h2>
+            <p>tu tez</p>
+        </a>
+
+        <a href="memories.html" class="card">
+            <div class="icon">✨</div>
+            <h2>ALFABET</h2>
+            <p>tu tez XDDDDD
+            </p>
+        </a>
+
+        <a href="playlist.html" class="card">
+            <div class="icon">🎵</div>
+            <h2>PLAYLISTA</h2>
+            <p>Pioseneczki XDDDD.</p>
+        </a>
+
+
+    </section>
+
+</main>
+
+<footer>
+    Stworzone z myślą o Starym Schizofreniku ❤️
+</footer>
+
+</body>
+</html>
+
+
+
