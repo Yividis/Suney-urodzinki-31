@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Życzenia dla Sunyego 💜</title>
+
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #f5efff;
+    background:
+        radial-gradient(ellipse at top, #32134e 0%, #100817 55%, #08050d 100%);
+    padding: 35px 20px;
+}
+
+
+header {
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+.home {
+    display: inline-block;
+    color: #d7baff;
+    text-decoration: none;
+    border: 1px solid #7040a0;
+    padding: 11px 18px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+
+.home:hover {
+    background: #7136a0;
+    color: white;
+}
+
+
+.intro {
+    text-align: center;
+    margin: 65px auto 45px;
+}
+
+
+.intro span {
+    color: #c69aff;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+
+h1 {
+    font-size: clamp(32px, 6vw, 58px);
+    margin: 18px 0;
+    text-shadow: 0 0 25px #a34aff;
+}
+
+
+.intro p {
+    color: #c5b4d7;
+    line-height: 1.7;
+}
+
+
+.grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+}
+
+
+.person {
+    min-height: 100px;
+    border: 1px solid #60328a;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #261238, #120b1b);
+    color: #f5eaff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+    padding: 20px;
+}
+
+
+.person:hover {
+    transform: translateY(-5px);
+    border-color: #c18aff;
+    box-shadow: 0 0 25px #8b35c766;
+}
+
+
+.person::before {
+    content: "💜";
+    display: block;
+    margin-bottom: 12px;
+    font-size: 23px;
+}
+
+
+footer {
+    text-align: center;
+    color: #907da5;
+    margin: 55px 0 15px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+
+/* Okienko z życzeniami */
+
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #05020bdc;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 10;
+}
+
+
+.modal.active {
+    display: flex;
+}
+
+
+.modal-content {
+    width: 100%;
+    max-width: 500px;
+    background: linear-gradient(145deg, #32164b, #130b20);
+    border: 1px solid #b77aff;
+    border-radius: 22px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 0 50px #963fe966;
+    animation: appear 0.25s ease;
+}
+
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+.modal-content h2 {
+    color: #d7b1ff;
+    margin-bottom: 20px;
+}
+
+
+.modal-content p {
+    line-height: 1.8;
+    color: #eee1ff;
+    white-space: pre-wrap;
+}
+
+
+.close {
+    margin-top: 28px;
+    background: #853fc0;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+.close:hover {
+    background: #a65be5;
+}
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+    <a class="home" href="dashboard.html">← POWRÓT DO MENU</a>
+</header>
+
+
+<section class="intro">
+    <span>WIADOMOŚCI OD LUDKÓW</span>
+    <h1>Życzenia dla Suney'ego 💜</h1>
+    <p>
+        Każdy kafelek skrywa kilka słów od kochanych widzów. (nwm jak inaczej napisac oh)
+        <br>
+        Kliknij nick i odkryj wiadomość!
+    </p>
+</section>
+
+
+<main class="grid" id="wishesGrid"></main>
+
+
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <h2 id="modalName"></h2>
+        <p id="modalMessage"></p>
+        <button class="close" onclick="closeWish()">ZAMKNIJ ✦</button>
+    </div>
+</div>
+
+
+<footer>
+    Stworzone z myślą o Starym Schizofreniku ❤️
+</footer>
+
+
+<script>
+
+
+// TUTAJ DODAWAJ NICKI I ŻYCZENIA
+
+
+const wishes = [
+    {
+        nick: "LUDEK",
+        message: "TU ZYCZENIA"
+    },
+    {
+        nick: "LUDEK",
+        message: "ZYCZENIA"
+    },
+    {
+        nick: "LUDEK",
+        message: "ZYCZENIA"
+    },
+    {
+         nick: "LUDEK",
+        message: "ZYCZENIA"
+    },
+    {
+         nick: "LUDEK",
+        message: "ZYCZENIA"
+    },
+     {
+         nick: "LUDEK",
+        message: "ZYCZENIA"
+    }
+    
+];
+
+
+const grid = document.getElementById("wishesGrid");
+const modal = document.getElementById("modal");
+
+
+wishes.forEach((wish) => {
+    const card = document.createElement("button");
+    card.className = "person";
+    card.textContent = wish.nick;
+
+
+    card.onclick = () => {
+        document.getElementById("modalName").textContent = wish.nick;
+        document.getElementById("modalMessage").textContent = wish.message;
+        modal.classList.add("active");
+    };
+
+
+    grid.appendChild(card);
+});
+
+
+function closeWish() {
+    modal.classList.remove("active");
+}
+
+
+modal.addEventListener("click", (event) => {
+    if (event.target === modal) {
+        closeWish();
+    }
+});
+
+
+</script>
+
+
+</body>
+</html>
+
+
